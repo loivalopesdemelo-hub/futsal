@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de Futsal para Crianças</title>
+
+<style>
+body{
+font-family:Arial, sans-serif;
+background:#f0f8ff;
+text-align:center;
+margin:0;
+}
+
+.tela{
+display:none;
+padding:20px;
+}
+
+.ativa{
+display:block;
+}
+
+img{
+width:300px;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:15px;
+}
+
+.quiz{
+text-align:left;
+max-width:500px;
+margin:auto;
+}
+
+h1{
+color:#0066cc;
+}
+</style>
+</head>
+
+<body>
+
+<div id="tela1" class="tela ativa">
+<h1>⚽ Guia de Futsal</h1>
+<p>Aprenda futsal de forma divertida!</p>
+<button onclick="proxima(2)">Começar</button>
+</div>
+
+<div id="tela2" class="tela">
+<h1>A Quadra</h1>
+<img src="quadra.jpg">
+<p>O futsal é jogado em uma quadra com dois gols.</p>
+<button onclick="proxima(3)">Próxima</button>
+</div>
+
+<div id="tela3" class="tela">
+<h1>Jogadores</h1>
+<img src="jogadores.jpg">
+<p>Cada time possui 5 jogadores. Um deles é o goleiro.</p>
+<button onclick="proxima(4)">Próxima</button>
+</div>
+
+<div id="tela4" class="tela">
+<h1>Regras Básicas</h1>
+<p>✔ Não usar as mãos.</p>
+<p>✔ Respeitar o árbitro.</p>
+<p>✔ Fazer gols.</p>
+<button onclick="proxima(5)">Próxima</button>
+</div>
+
+<div id="tela5" class="tela">
+<h1>Cartões</h1>
+<img src="cartoes.jpg">
+<p>🟨 Amarelo = Aviso</p>
+<p>🟥 Vermelho = Expulsão</p>
+<button onclick="proxima(6)">Ir para o Quiz</button>
+</div>
+
+<div id="tela6" class="tela">
+<h1>Quiz Final</h1>
+
+<div class="quiz">
+
+<p>1. Quantos jogadores há em cada time?</p>
+<input type="radio" name="q1" value="errado">3<br>
+<input type="radio" name="q1" value="certo">5<br>
+
+<p>2. Quem pode usar as mãos?</p>
+<input type="radio" name="q2" value="errado">Todos<br>
+<input type="radio" name="q2" value="certo">Goleiro<br>
+
+<p>3. Objetivo do jogo?</p>
+<input type="radio" name="q3" value="certo">Fazer gols<br>
+<input type="radio" name="q3" value="errado">Pular<br>
+
+<p>4. Cartão amarelo significa?</p>
+<input type="radio" name="q4" value="certo">Aviso<br>
+<input type="radio" name="q4" value="errado">Vitória<br>
+
+<p>5. Onde é jogado o futsal?</p>
+<input type="radio" name="q5" value="certo">Quadra<br>
+<input type="radio" name="q5" value="errado">Piscina<br>
+
+<button onclick="corrigir()">Ver Resultado</button>
+
+<p id="resultado"></p>
+
+</div>
+</div>
+
+<script>
+function proxima(num){
+document.querySelectorAll('.tela').forEach(t=>{
+t.classList.remove('ativa');
+});
+document.getElementById('tela'+num).classList.add('ativa');
+}
+
+function corrigir(){
+let pontos = 0;
+
+for(let i=1;i<=5;i++){
+let resposta = document.querySelector('input[name="q'+i+'"]:checked');
+if(resposta && resposta.value=="certo"){
+pontos++;
+}
+}
+
+document.getElementById("resultado").innerHTML =
+"Você acertou " + pontos + " de 5 perguntas!";
+}
+</script>
+
+</body>
+</html>
