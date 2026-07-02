@@ -1,147 +1,299 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Guia de Futsal para Crianças</title>
 
-<style>
-body{
-font-family:Arial, sans-serif;
-background:#f0f8ff;
-text-align:center;
-margin:0;
-}
+<title>Guia Visual de Futsal Infantil</title>
 
-.tela{
-display:none;
-padding:20px;
-}
+<link rel="stylesheet" href="style.css">
 
-.ativa{
-display:block;
-}
-
-img{
-width:300px;
-border-radius:10px;
-}
-
-button{
-padding:10px 20px;
-font-size:16px;
-background:#28a745;
-color:white;
-border:none;
-border-radius:8px;
-cursor:pointer;
-margin-top:15px;
-}
-
-.quiz{
-text-align:left;
-max-width:500px;
-margin:auto;
-}
-
-h1{
-color:#0066cc;
-}
-</style>
 </head>
 
 <body>
 
-<div id="tela1" class="tela ativa">
-<h1>⚽ Guia de Futsal</h1>
-<p>Aprenda futsal de forma divertida!</p>
-<button onclick="proxima(2)">Começar</button>
+<!-- TELA 1 -->
+
+<div class="tela ativa" id="tela1">
+
+<h1>⚽ Guia Visual de Futsal Infantil ⚽</h1>
+
+<img src="jogando futsal.jpg" alt="Crianças jogando futsal">
+
+<h2>Bem-vindo!</h2>
+
+<p>
+Aprenda futsal brincando!
+</p>
+
+<p>
+Neste jogo você vai conhecer:
+</p>
+
+<p>🏟️ A quadra</p>
+
+<p>👦 Os jogadores</p>
+
+<p>🧤 O goleiro</p>
+
+<p>⚽ O objetivo do jogo</p>
+
+<p>📋 As regras</p>
+
+<p>🟨🟥 Os cartões</p>
+
+<p>🎯 Um quiz divertido</p>
+
+<button onclick="mostrarTela(2)">
+COMEÇAR 🚀
+</button>
+
 </div>
 
-<div id="tela2" class="tela">
-<h1>A Quadra</h1>
-<img src="quadra.jpg">
-<p>O futsal é jogado em uma quadra com dois gols.</p>
-<button onclick="proxima(3)">Próxima</button>
+<!-- TELA 2 -->
+
+<div class="tela" id="tela2">
+
+<h1>🏟️ A QUADRA</h1>
+
+<img src="quadra.jpg" alt="Quadra de futsal">
+
+<h2>Onde o futsal é jogado?</h2>
+
+<p>
+👦 O futsal é jogado em uma quadra.
+</p>
+
+<p>
+🥅 Existem dois gols.
+</p>
+
+<p>
+⚽ A bola deve ficar dentro da quadra.
+</p>
+
+<p>
+📏 A quadra possui linhas que ajudam os jogadores.
+</p>
+
+<p>
+🟢 A área do goleiro é um espaço especial.
+</p>
+
+<button onclick="mostrarTela(3)">
+PRÓXIMA ➜
+</button>
+
 </div>
 
-<div id="tela3" class="tela">
-<h1>Jogadores</h1>
-<img src="jogadores.jpg">
-<p>Cada time possui 5 jogadores. Um deles é o goleiro.</p>
-<button onclick="proxima(4)">Próxima</button>
+<!-- TELA 3 -->
+
+<div class="tela" id="tela3">
+
+<h1>👦👧 JOGADORES</h1>
+
+<img src="jogando futsal.jpg" alt="Jogadores">
+
+<h2>Quem joga?</h2>
+
+<p>
+👦 Cada equipe possui 5 jogadores.
+</p>
+
+<p>
+🧤 Um deles é o goleiro.
+</p>
+
+<p>
+🤝 Todos devem jogar em equipe.
+</p>
+
+<p>
+⚽ Passar a bola ajuda o time.
+</p>
+
+<p>
+😊 Jogar com respeito é muito importante.
+</p>
+
+<button onclick="mostrarTela(4)">
+PRÓXIMA ➜
+</button>
+
 </div>
 
-<div id="tela4" class="tela">
-<h1>Regras Básicas</h1>
-<p>✔ Não usar as mãos.</p>
-<p>✔ Respeitar o árbitro.</p>
-<p>✔ Fazer gols.</p>
-<button onclick="proxima(5)">Próxima</button>
+<!-- TELA 4 -->
+
+<div class="tela" id="tela4">
+
+<h1>🧤 O GOLEIRO</h1>
+
+<img src="goleiro.jpg" alt="Goleiro">
+
+<h2>Qual é a função dele?</h2>
+
+<p>
+🥅 Defender o gol.
+</p>
+
+<p>
+🙌 Dentro da área ele pode usar as mãos.
+</p>
+
+<p>
+⚽ Ele ajuda o time a não sofrer gols.
+</p>
+
+<p>
+🧤 Um bom goleiro precisa ficar atento.
+</p>
+
+<button onclick="mostrarTela(5)">
+PRÓXIMA ➜
+</button>
+
 </div>
 
-<div id="tela5" class="tela">
-<h1>Cartões</h1>
-<img src="cartoes.jpg">
-<p>🟨 Amarelo = Aviso</p>
-<p>🟥 Vermelho = Expulsão</p>
-<button onclick="proxima(6)">Ir para o Quiz</button>
+<!-- TELA 5 -->
+
+<div class="tela" id="tela5">
+
+<h1>⚽ OBJETIVO DO JOGO</h1>
+
+<img src="fazendo gol.jpg" alt="Objetivo do jogo">
+
+<h2>Como vencer?</h2>
+
+<p>
+🥅 Fazer gols no adversário.
+</p>
+
+<p>
+🏆 Ganha quem marcar mais gols.
+</p>
+
+<p>
+🤝 Trabalhe sempre em equipe.
+</p>
+
+<p>
+😊 Divirta-se jogando.
+</p>
+
+<button onclick="mostrarTela(6)">
+PRÓXIMA ➜
+</button>
+
+</div>
+<!-- TELA 6 -->
+
+<div class="tela" id="tela6">
+
+<h1>📋 REGRAS DO FUTSAL</h1>
+
+<img src="regras do futsal.jpg" alt="Regras do futsal">
+
+<h2>Aprenda as regras!</h2>
+
+<p>🚫 Somente o goleiro pode usar as mãos dentro da área.</p>
+
+<p>⚽ Não pode empurrar ou chutar os colegas.</p>
+
+<p>🤝 Respeite seus amigos e jogue em equipe.</p>
+
+<p>👨‍⚖️ Respeite sempre o árbitro.</p>
+
+<p>🥅 O objetivo é marcar gols.</p>
+
+<p>😊 Divirta-se e jogue com honestidade.</p>
+
+<button onclick="mostrarTela(7)">
+PRÓXIMA ➜
+</button>
+
 </div>
 
-<div id="tela6" class="tela">
-<h1>Quiz Final</h1>
+<!-- TELA 7 -->
+
+<div class="tela" id="tela7">
+
+<h1>🟨🟥 CARTÕES</h1>
+
+<img src="cartões.jpg" alt="Cartões do árbitro">
+
+<h2>O que significam?</h2>
+
+<p>🟨 Cartão Amarelo = Aviso.</p>
+
+<p>🟥 Cartão Vermelho = O jogador sai da partida.</p>
+
+<p>👍 Jogue com respeito para não receber cartões.</p>
+
+<button onclick="mostrarTela(8)">
+IR PARA O QUIZ 🎯
+</button>
+
+</div>
+
+<!-- TELA 8 -->
+
+<div class="tela" id="tela8">
+
+<h1>🎯 QUIZ FINAL</h1>
+
+<img src="jogando futsal.jpg" alt="Quiz Infantil">
 
 <div class="quiz">
 
-<p>1. Quantos jogadores há em cada time?</p>
-<input type="radio" name="q1" value="errado">3<br>
-<input type="radio" name="q1" value="certo">5<br>
+<p><strong>1. Quantos jogadores tem cada time?</strong></p>
 
-<p>2. Quem pode usar as mãos?</p>
-<input type="radio" name="q2" value="errado">Todos<br>
-<input type="radio" name="q2" value="certo">Goleiro<br>
+<label><input type="radio" name="q1" value="0"> 4 jogadores</label><br>
+<label><input type="radio" name="q1" value="1"> 5 jogadores</label><br><br>
 
-<p>3. Objetivo do jogo?</p>
-<input type="radio" name="q3" value="certo">Fazer gols<br>
-<input type="radio" name="q3" value="errado">Pular<br>
+<p><strong>2. Quem pode usar as mãos?</strong></p>
 
-<p>4. Cartão amarelo significa?</p>
-<input type="radio" name="q4" value="certo">Aviso<br>
-<input type="radio" name="q4" value="errado">Vitória<br>
+<label><input type="radio" name="q2" value="0"> Todos</label><br>
+<label><input type="radio" name="q2" value="1"> Apenas o goleiro</label><br><br>
 
-<p>5. Onde é jogado o futsal?</p>
-<input type="radio" name="q5" value="certo">Quadra<br>
-<input type="radio" name="q5" value="errado">Piscina<br>
+<p><strong>3. Onde o futsal é jogado?</strong></p>
 
-<button onclick="corrigir()">Ver Resultado</button>
+<label><input type="radio" name="q3" value="1"> Na quadra</label><br>
+<label><input type="radio" name="q3" value="0"> Na praia</label><br><br>
 
-<p id="resultado"></p>
+<p><strong>4. Qual é o objetivo do jogo?</strong></p>
+
+<label><input type="radio" name="q4" value="1"> Fazer gols</label><br>
+<label><input type="radio" name="q4" value="0"> Pegar a bola com a mão</label><br><br>
+
+<p><strong>5. O cartão vermelho significa:</strong></p>
+
+<label><input type="radio" name="q5" value="1"> Expulsão</label><br>
+<label><input type="radio" name="q5" value="0"> Vitória</label><br><br>
+
+<button onclick="corrigirQuiz()">
+🏆 VER RESULTADO
+</button>
+
+<h2 id="resultado"></h2>
+
+<br>
+
+<button onclick="reiniciarQuiz()">
+🔄 JOGAR NOVAMENTE
+</button>
 
 </div>
+
 </div>
 
-<script>
-function proxima(num){
-document.querySelectorAll('.tela').forEach(t=>{
-t.classList.remove('ativa');
-});
-document.getElementById('tela'+num).classList.add('ativa');
-}
+<footer style="margin-top:40px;padding:20px;background:#1b5e20;color:white;">
+<p>⚽ Guia Visual de Futsal Infantil</p>
+<p>Projeto Educativo para crianças de até 10 anos.</p>
+</footer>
 
-function corrigir(){
-let pontos = 0;
-
-for(let i=1;i<=5;i++){
-let resposta = document.querySelector('input[name="q'+i+'"]:checked');
-if(resposta && resposta.value=="certo"){
-pontos++;
-}
-}
-
-document.getElementById("resultado").innerHTML =
-"Você acertou " + pontos + " de 5 perguntas!";
-}
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>

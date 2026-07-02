@@ -1,0 +1,318 @@
+/* ===========================
+   GUIA VISUAL DE FUTSAL
+   Tema Infantil em Verde
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+
+    background:linear-gradient(
+    180deg,
+    #d9ffd9,
+    #b5f5b5,
+    #81e681,
+    #4CAF50
+    );
+
+    text-align:center;
+
+    overflow-x:hidden;
+
+}
+
+/* TELAS */
+
+.tela{
+
+    display:none;
+
+    min-height:100vh;
+
+    padding:40px 20px;
+
+    animation:aparecer .8s;
+
+}
+
+.ativa{
+
+    display:block;
+
+}
+
+/* TÍTULOS */
+
+h1{
+
+    color:#006400;
+
+    font-size:50px;
+
+    margin-bottom:15px;
+
+    text-shadow:3px 3px white;
+
+}
+
+h2{
+
+    color:#228B22;
+
+    margin:20px;
+
+    font-size:32px;
+
+}
+
+/* TEXTOS */
+
+p{
+
+    font-size:24px;
+
+    color:#064420;
+
+    margin:12px;
+
+    line-height:35px;
+
+    font-weight:bold;
+
+}
+
+/* IMAGENS */
+
+img{
+
+    width:500px;
+
+    max-width:90%;
+
+    border-radius:25px;
+
+    border:8px solid white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    margin:25px;
+
+    transition:.4s;
+
+}
+
+img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* BOTÕES */
+
+button{
+
+    background:#2E7D32;
+
+    color:white;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:18px 40px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    margin-top:25px;
+
+    transition:.4s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+button:hover{
+
+    background:#1B5E20;
+
+    transform:scale(1.08);
+
+}
+
+/* QUIZ */
+
+.quiz{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:35px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+    text-align:left;
+
+}
+
+.quiz p{
+
+    color:#1B5E20;
+
+    font-size:23px;
+
+}
+
+.quiz input{
+
+    transform:scale(1.5);
+
+    margin:10px;
+
+}
+
+.quiz label{
+
+    font-size:22px;
+
+}
+
+/* RESULTADO */
+
+#resultado{
+
+    text-align:center;
+
+    color:#006400;
+
+    font-size:34px;
+
+    margin-top:25px;
+
+    font-weight:bold;
+
+}
+
+/* RODAPÉ */
+
+footer{
+
+    background:#1B5E20;
+
+    color:white;
+
+    padding:25px;
+
+    margin-top:40px;
+
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:34px;
+
+    }
+
+    h2{
+
+        font-size:26px;
+
+    }
+
+    p{
+
+        font-size:20px;
+
+        line-height:30px;
+
+    }
+
+    img{
+
+        width:95%;
+
+    }
+
+    button{
+
+        width:90%;
+
+        font-size:20px;
+
+    }
+
+}
+
+/* Ícones decorativos */
+
+body::before{
+
+    content:"⚽ ⚽ ⚽";
+
+    position:fixed;
+
+    top:10px;
+
+    left:20px;
+
+    font-size:40px;
+
+    opacity:.20;
+
+}
+
+body::after{
+
+    content:"🥅 🌟 ⚽";
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    font-size:40px;
+
+    opacity:.20;
+
+}
